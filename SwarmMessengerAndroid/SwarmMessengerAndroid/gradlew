@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+# Minimal Gradle wrapper launcher (requires gradle-wrapper.jar downloaded by Android Studio/Gradle)
+DIR="$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)"
+exec java -classpath "$DIR/gradle/wrapper/gradle-wrapper.jar" org.gradle.wrapper.GradleWrapperMain "$@"

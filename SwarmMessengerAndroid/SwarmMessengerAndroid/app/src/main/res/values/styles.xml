@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.SwarmMessenger" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">?attr/colorPrimary</item>
+        <item name="colorPrimaryVariant">?attr/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">?attr/colorOnPrimary</item>
+    </style>
+</resources>
